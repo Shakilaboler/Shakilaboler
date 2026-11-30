@@ -13,7 +13,7 @@ My flagship product. An electronic health record and electronic medication admin
 - **Incident reporting, e-signatures and audit trails** built in for inspection readiness
 - **Role-based access** for caregivers and administrators
 
-[Live demo](https://app.acgcompliance.com)
+[Learn more at acgcompliance.com](https://acgcompliance.com)
 
 ## Also building
 
