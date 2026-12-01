@@ -39,6 +39,17 @@ Java, TypeScript, JavaScript, React, Next.js, Angular, Node.js, Python, PostgreS
 - CookSys FastTrack Developer Program
 - Certified Semiconductor Technician
 
+## Public code samples
+
+Older projects, rebuilt in Version 2 with current frameworks, tests and accessibility fixes.
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Who's Who: Spotify Guessing Game](https://github.com/Shakilaboler/spotifyGuessingGame) | Music quiz with Spotify login (Authorization Code with PKCE) | Angular 22, TypeScript, Vitest |
+| [SLY: Sound Like Yourself](https://github.com/Shakilaboler/sly-app) | Landing page with Stripe Checkout and signed webhooks | React 19, TypeScript, Vite, Tailwind CSS |
+| [Portfolio site](https://github.com/Shakilaboler/Shakilaboler.github.io) | Responsive, accessible personal site on GitHub Pages | HTML, CSS, JavaScript |
+
 ## Contact
 
-Portfolio: [shakila-dev.vercel.app](https://shakila-dev.vercel.app)
+- Portfolio: [shakila-dev.vercel.app](https://shakila-dev.vercel.app)
+- Travel site: [shakila-travel.vercel.app](https://shakila-travel.vercel.app)
